@@ -78,7 +78,7 @@ row 固定 `command: memtrace`（用 `MEMTRACE_BIN` 覆盖；零安装可整行�
 
 ## 兼容性
 
-- DeepSeek Harness `>=0.1.0-rc.6 <0.3.0`（已对照当前版本 `0.2.2-rc.5` 验证）。
+- DeepSeek Harness `>=0.1.0-rc.6 <0.4.0`（已对照 `0.2.2-rc.5` 验证；插件使用的 API 在 `0.3.0-rc.2` 中未变）。
 - 按 Session 路由需要带 `perWorkingDirectory` 的 dsh-mcp-client；原版 `0.2.2-rc.5` 需整行重述并设 `cwd`。
 - DSH `0.2.1-alpha.3+` 以 `engines.dsh` 判定兼容；更早的 DSH 读取 `@deepseek-ai/dsh` peer 范围。
 - Node `>=22.19.0`（DSH `0.2.x` 自身要求 Node `>=24.9`；桌面应用自带运行时）。

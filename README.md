@@ -146,7 +146,7 @@ On a stock dsh, `perWorkingDirectory` is ignored: restate the `mcp-memtrace` row
 
 | Surface | Status |
 | --- | --- |
-| Harness | DeepSeek Harness `>=0.1.0-rc.6 <0.3.0` — verified against `0.2.2-rc.5` (current release) |
+| Harness | DeepSeek Harness `>=0.1.0-rc.6 <0.4.0` — verified against `0.2.2-rc.5`; the plugin uses no API that changed in `0.3.0-rc.2` (checked against its sources) |
 | Per-Session routing | Needs a dsh-mcp-client with `perWorkingDirectory`; stock `0.2.2-rc.5` needs the row restated with `cwd` |
 | Compat check | `engines.dsh` decides on DSH `0.2.1-alpha.3`+; older DSH reads the `@deepseek-ai/dsh` peer range |
 | Node | `>=22.19.0` (DSH `0.2.x` itself requires Node `>=24.9`; the desktop app bundles its own runtime) |

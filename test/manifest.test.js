@@ -37,12 +37,12 @@ describe('DSH bundle contract', () => {
     assert.doesNotMatch(body, /workspace create/)
   })
 
-  it('declares the DSH 0.2 compatibility contract: engines.dsh mirrors the peer range', () => {
+  it('declares the DSH 0.2-0.3 compatibility contract: engines.dsh mirrors the peer range', () => {
     const manifest = JSON.parse(readFileSync(join(packageRoot, 'package.json'), 'utf8'))
     assert.equal(manifest.dsh.manifestVersion, 1)
     assert.equal(typeof manifest.engines.dsh, 'string')
     assert.equal(manifest.engines.dsh, manifest.peerDependencies['@deepseek-ai/dsh'])
-    assert.match(manifest.engines.dsh, /^>=0\.1\.0-rc\.6 <0\.3\.0-0$/)
+    assert.match(manifest.engines.dsh, /^>=0\.1\.0-rc\.6 <0\.4\.0-0$/)
     assert.equal(manifest.icon, './assets/icon.svg')
     assert.ok(existsSync(join(packageRoot, manifest.icon)), 'declared icon must ship in the package')
   })
